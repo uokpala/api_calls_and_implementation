@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <script defer src="script.js"></script>
+    <title>Dummy json fetch lesson</title>
+</head>
+<body>
+    <h1>list of our products</h1>
+   
+
+    <div class="controls">
+    <button class="load" onclick="getProducts()">get products(load)</button>
+     <button class="load" onclick="createProducts()"> create product (post)</button>
+      <button class="load" onclick="replaceProducts()">replace product(put)</button>
+       <button class="load" onclick="updateProducts()">edit products(patch)</button>
+        <button class="load" onclick="deleteProducts()">delete/remove products</button>
+    </div>
+    <div id="status-box">Click any button above to watch this box to know which api is trigerred.</div>
+
+ <div id="products-container">click on the load product button.</div>
+</body>
+</html>
